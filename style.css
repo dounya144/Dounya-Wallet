@@ -1,0 +1,146 @@
+/* style.css - تصميم Dounya Wallet */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* خلفية متدرجة ناعمة من البنفسجي للوردي */
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%), linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    background-blend-mode: multiply;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #e0c3fc; /* إطار بنفسجي فاتح */
+}
+
+h2 {
+    text-align: center;
+    /* نص متدرج من الوردي للبنفسجي */
+    background: linear-gradient(to right, #ec4899, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #fdf6b2; /* إطار أصفر فاتح جداً */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #6b7280;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 10px 0;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ec4899; /* وردي عند التركيز */
+}
+
+.btn-add {
+    width: 100%;
+    padding: 12px;
+    /* زر متدرج وردي وبنفسجي */
+    background: linear-gradient(to right, #ec4899, #8b5cf6);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+.btn-add:hover {
+    opacity: 0.9;
+}
+
+table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+th {
+    background-color: #fdf6b2; /* رأس الجدول أصفر فاتح */
+    color: #92400e;
+    padding: 12px;
+    border-radius: 8px 8px 0 0;
+}
+
+td {
+    border-bottom: 1px solid #f3f4f6;
+    padding: 12px;
+    text-align: center;
+    color: #374151;
+}
+
+.delete-btn {
+    background: #fee2e2; /* خلفية حمراء فاتحة جداً */
+    color: #dc2626;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.summary {
+    text-align: center;
+    margin-top: 25px;
+    padding: 15px;
+    /* خلفية متدرجة صفراء وبنفسجية فاتحة */
+    background: linear-gradient(135deg, #fef9c3 0%, #e0c3fc 100%);
+    border-radius: 12px;
+    border: 1px solid #fdf6b2;
+}
+
+.summary h3 {
+    margin: 0;
+    color: #4b5563;
+}
+
+#remainingAmount {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.reset-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #f3f4f6;
+    color: #6b7280;
+    border: 1px solid #e5e7eb;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
